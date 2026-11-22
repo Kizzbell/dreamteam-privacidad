@@ -51,7 +51,7 @@
 
 <h3>1.5 Servicios que tú conectas (Garmin Connect™ y Strava)</h3>
 <p>Si decides conectar tu cuenta de <strong>Garmin Connect</strong> o de <strong>Strava</strong> desde <em>Perfil → Conexiones</em>, la App recibe automáticamente las actividades de carrera, caminata o trekking que registres con tu reloj o en esos servicios: fecha y hora, distancia, duración, ritmo, recorrido GPS, nombre de la actividad y, en el caso de Garmin, el modelo del dispositivo que la registró. No recibimos otros datos de esas cuentas (frecuencia cardíaca, sueño, peso, datos de salud ni actividades de otros deportes).</p>
-<p>Si tu entrenador te asigna un entrenamiento y tú lo envías a tu reloj, la App manda a Garmin Connect solo la estructura de esa sesión (pasos, distancias, tiempos y ritmos objetivo), para que aparezca en tu dispositivo.</p>
+<p>Si tu entrenador te asigna un entrenamiento o una ruta y tú los envías a tu reloj, la App manda a Garmin Connect solo la estructura de esa sesión (pasos, distancias, tiempos y ritmos objetivo) o el trazado de la ruta, para que aparezcan en tu dispositivo.</p>
 <p>Para mantener la conexión guardamos los tokens de acceso que entrega cada servicio, en una tabla protegida a la que la App no tiene acceso directo. Puedes desconectar cualquiera de los dos servicios en cualquier momento desde <em>Perfil → Conexiones</em>, o desde la configuración de tu cuenta de Garmin Connect o Strava: al hacerlo, dejamos de recibir actividades y borramos los tokens. Las actividades ya importadas se tratan igual que cualquier otro entrenamiento tuyo (puedes borrarlas desde el feed, y se eliminan si eliminas tu cuenta).</p>
 <p>Los datos de Garmin se usan únicamente para mostrar tus entrenamientos a ti y a tu propio equipo, y para que tu entrenador ajuste tu plan. <strong>No vendemos datos de Garmin ni de Strava, no los compartimos con terceros para sus propios fines, y no los usamos para publicidad ni para entrenar, evaluar o mejorar modelos de inteligencia artificial.</strong> La App no procesa datos de Garmin con sistemas de inteligencia artificial.</p>
 
@@ -99,7 +99,7 @@
   <tr><td>Expo (Expo Application Services)</td><td>Entrega de notificaciones push</td><td>Token de notificaciones y el contenido de cada aviso</td></tr>
   <tr><td>Apple (Apple Maps / APNs)</td><td>Visualización de mapas en iOS y entrega final de notificaciones</td><td>Región del mapa mostrada; notificaciones dirigidas a tu dispositivo</td></tr>
   <tr><td>Google (Google Maps)</td><td>Visualización de mapas en Android</td><td>Región del mapa mostrada</td></tr>
-  <tr><td>Garmin (Garmin Connect)</td><td>Origen de tus actividades y destino de los entrenamientos que envías al reloj, solo si conectas tu cuenta</td><td>Las actividades y entrenamientos descritos en la sección 1.5</td></tr>
+  <tr><td>Garmin (Garmin Connect)</td><td>Origen de tus actividades y destino de los entrenamientos y rutas que envías al reloj, solo si conectas tu cuenta</td><td>Las actividades, entrenamientos y rutas descritos en la sección 1.5</td></tr>
   <tr><td>Strava</td><td>Origen de tus actividades, solo si conectas tu cuenta</td><td>Las actividades descritas en la sección 1.5</td></tr>
 </table>
 <p>Los datos que recibimos de Garmin se almacenan en Supabase y no se entregan a ningún otro proveedor.</p>
