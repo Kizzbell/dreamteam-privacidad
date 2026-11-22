@@ -28,7 +28,7 @@
 <body>
 
 <h1>Política de Privacidad — DreamTeam Chile App</h1>
-<p class="fecha"><strong>Última actualización: 18 de julio de 2026</strong></p>
+<p class="fecha"><strong>Última actualización: 22 de noviembre de 2026</strong></p>
 
 <p>Esta Política de Privacidad describe cómo la aplicación móvil <strong>DreamTeam Chile</strong> (en adelante, "la App") recolecta, usa, almacena, comparte y protege tus datos personales, y cuáles son tus derechos sobre ellos. La App es operada por el club deportivo <strong>Dream Team Chile</strong> (en adelante, "el Club"), responsable del tratamiento de los datos, con contacto en <strong>connectdreamteamchile@gmail.com</strong>.</p>
 
@@ -49,7 +49,13 @@
 <h3>1.4 Identificadores técnicos</h3>
 <p>Un token de notificaciones push (identificador técnico anónimo de tu dispositivo, generado por el servicio de notificaciones) que permite enviarte avisos de tu equipo, como alertas de seguridad o el inicio de un entrenamiento grupal.</p>
 
-<h3>1.5 Datos que NO recolectamos</h3>
+<h3>1.5 Servicios que tú conectas (Garmin Connect™ y Strava)</h3>
+<p>Si decides conectar tu cuenta de <strong>Garmin Connect</strong> o de <strong>Strava</strong> desde <em>Perfil → Conexiones</em>, la App recibe automáticamente las actividades de carrera, caminata o trekking que registres con tu reloj o en esos servicios: fecha y hora, distancia, duración, ritmo, recorrido GPS, nombre de la actividad y, en el caso de Garmin, el modelo del dispositivo que la registró. No recibimos otros datos de esas cuentas (frecuencia cardíaca, sueño, peso, datos de salud ni actividades de otros deportes).</p>
+<p>Si tu entrenador te asigna un entrenamiento y tú lo envías a tu reloj, la App manda a Garmin Connect solo la estructura de esa sesión (pasos, distancias, tiempos y ritmos objetivo), para que aparezca en tu dispositivo.</p>
+<p>Para mantener la conexión guardamos los tokens de acceso que entrega cada servicio, en una tabla protegida a la que la App no tiene acceso directo. Puedes desconectar cualquiera de los dos servicios en cualquier momento desde <em>Perfil → Conexiones</em>, o desde la configuración de tu cuenta de Garmin Connect o Strava: al hacerlo, dejamos de recibir actividades y borramos los tokens. Las actividades ya importadas se tratan igual que cualquier otro entrenamiento tuyo (puedes borrarlas desde el feed, y se eliminan si eliminas tu cuenta).</p>
+<p>Los datos de Garmin se usan únicamente para mostrar tus entrenamientos a ti y a tu propio equipo, y para que tu entrenador ajuste tu plan. <strong>No vendemos datos de Garmin ni de Strava, no los compartimos con terceros para sus propios fines, y no los usamos para publicidad ni para entrenar, evaluar o mejorar modelos de inteligencia artificial.</strong> La App no procesa datos de Garmin con sistemas de inteligencia artificial.</p>
+
+<h3>1.6 Datos que NO recolectamos</h3>
 <ul>
   <li>No recolectamos datos con fines publicitarios. La App no contiene publicidad.</li>
   <li>No usamos herramientas de análisis de comportamiento (analytics) de terceros.</li>
@@ -93,7 +99,10 @@
   <tr><td>Expo (Expo Application Services)</td><td>Entrega de notificaciones push</td><td>Token de notificaciones y el contenido de cada aviso</td></tr>
   <tr><td>Apple (Apple Maps / APNs)</td><td>Visualización de mapas en iOS y entrega final de notificaciones</td><td>Región del mapa mostrada; notificaciones dirigidas a tu dispositivo</td></tr>
   <tr><td>Google (Google Maps)</td><td>Visualización de mapas en Android</td><td>Región del mapa mostrada</td></tr>
+  <tr><td>Garmin (Garmin Connect)</td><td>Origen de tus actividades y destino de los entrenamientos que envías al reloj, solo si conectas tu cuenta</td><td>Las actividades y entrenamientos descritos en la sección 1.5</td></tr>
+  <tr><td>Strava</td><td>Origen de tus actividades, solo si conectas tu cuenta</td><td>Las actividades descritas en la sección 1.5</td></tr>
 </table>
+<p>Los datos que recibimos de Garmin se almacenan en Supabase y no se entregan a ningún otro proveedor.</p>
 
 <h3>5.3 Lo que nunca hacemos</h3>
 <ul>
@@ -133,6 +142,8 @@
   <li><strong>Rectificación</strong>: corregir tus datos desde <em>Perfil → Editar</em>, o solicitándolo por correo.</li>
   <li><strong>Eliminación</strong>: borrar publicaciones individuales del feed (que también se eliminan de tu historial), o eliminar tu cuenta completa (ver sección 10).</li>
   <li><strong>Revocar permisos</strong>: desactivar la ubicación o las notificaciones desde los ajustes de iOS en cualquier momento. La App seguirá funcionando en lo que no dependa de esos permisos.</li>
+  <li><strong>Retirar el consentimiento de Garmin o Strava</strong>: desconectar el servicio desde <em>Perfil → Conexiones</em> o desde la configuración de tu cuenta en ese servicio (ver sección 1.5).</li>
+  <li><strong>Exportación</strong>: pedirnos una copia de tus entrenamientos escribiendo al correo de contacto.</li>
 </ul>
 <p>Para cualquier solicitud sobre tus datos, escríbenos a <strong>connectdreamteamchile@gmail.com</strong>. Respondemos dentro de un plazo máximo de 30 días.</p>
 
@@ -143,6 +154,7 @@
   <li>Tu ficha de emergencia completa.</li>
   <li>Todos tus entrenamientos publicados y sus recorridos.</li>
   <li>Tus reacciones (aplausos) y tu token de notificaciones.</li>
+  <li>Tu conexión con Garmin Connect: avisamos a Garmin para que deje de compartir tus datos con la App, y borramos los tokens.</li>
 </ul>
 <p>La eliminación es inmediata e irreversible. También puedes solicitar la eliminación escribiendo a <strong>connectdreamteamchile@gmail.com</strong>.</p>
 
